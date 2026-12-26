@@ -39,7 +39,7 @@ const Home = () => {
     return match ? match[1].trim() : response.trim();
   }
 
-  // ⚠️ API Key (you said you want it inside the file)
+
   const ai = new GoogleGenAI({
    
   });
