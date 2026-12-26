@@ -41,7 +41,7 @@ const Home = () => {
 
   // ⚠️ API Key (you said you want it inside the file)
   const ai = new GoogleGenAI({
-    apiKey: "AIzaSyBe3bwCyCqj6G7s9C2tjVS157TEnUetjBc"
+   
   });
 
   // ✅ Generate code
